@@ -1,9 +1,13 @@
 class Job {
     final int id;
-    final long millis;                // how long the job sleeps
-    String status = "PENDING";        // PENDING, RUNNING, DONE
-    String worker;                    // who has it (null = nobody)
-    long submitted, started, finished;
+    final long millis;
+
+    String status = "PENDING";
+    String worker;
+
+    long submitted;
+    long started;
+    long finished;
 
     Job(int id, long millis) {
         this.id = id;
@@ -11,3 +15,4 @@ class Job {
         this.submitted = System.currentTimeMillis();
     }
 }
+
